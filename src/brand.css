@@ -1,0 +1,24 @@
+/* Racer / Odysea colors: white surfaces, coastal blue, restrained action/result gold. */
+:root {
+  --ink: #11110f;
+  --muted: #4b5e6d;
+  --surface: #ffffff;
+  --canvas: #f1f8fc;
+  --panel: #e3f2fb;
+  --panel-strong: #c5e4f6;
+  --blue: #06b6d4;
+  --action: #076b8c;
+  --action-hover: #075773;
+  --gold: #b88b32;
+  --gold-soft: #e6c77a;
+  --line: #b8d5e4;
+  --wash: #076b8c0b;
+  --veil: #fffffff0;
+  --glass: #ffffffdb;
+  --shadow: #143a5215;
+  --scrim: #15374955;
+  --danger: #b84430;
+}
+.odysea-logo { width: 145px; height: 66px; object-fit: contain; display: block; flex: none; }
+.sports-label { font: 750 10px 'Manrope',sans-serif; letter-spacing: .15em; text-transform: uppercase; color: var(--action); padding-left: 12px; border-left: 1px solid var(--line); }
+@media(max-width:760px) { .odysea-logo { width: 113px; height: 54px; } .sports-label { font-size: 8px; padding-left: 9px; } }

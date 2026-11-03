@@ -13,7 +13,7 @@ export class RaceField {
       {
         id: "you",
         name: "YOU",
-        color: "#dd542f",
+        color: "#6ba6ff",
         slot: 2,
         isPlayer: true,
         car: player,

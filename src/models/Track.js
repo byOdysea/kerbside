@@ -81,8 +81,8 @@ export class Track {
         const color = new THREE.Color(
           curb
             ? Math.floor((i * this.length) / n / 3) % 2
-              ? "#ede7d7"
-              : "#c96043"
+              ? "#ffffff"
+              : "#78b9db"
             : "#ffffff",
         );
         colors.push(color.r, color.g, color.b);
@@ -178,7 +178,7 @@ export class Track {
     line.rotation.x = -Math.PI / 2;
     line.position.y = 0.06;
     root.add(line);
-    const steel = material("#344a43");
+    const steel = material("#86b8d1");
     for (const x of [-7.6, 7.6])
       box(root, [0.35, 6.6, 0.35], [x, 3.3, 0], steel);
     box(root, [16, 1.05, 0.55], [0, 6.2, 0], steel);
@@ -186,8 +186,8 @@ export class Track {
       "V A L L E  /  M O T O R  P A R K",
       15,
       0.85,
-      "#f1ebdb",
-      "#344a43",
+      "#11110f",
+      "#86b8d1",
     );
     sign.position.set(0, 6.2, -0.29);
     sign.rotation.y = Math.PI;
@@ -210,7 +210,7 @@ export class Track {
       const s = this.layout.sample(distance),
         x = s.x - s.nx * 8.8,
         z = s.z - s.nz * 8.8;
-      const sign = label(text, 2, 1, "#233a32", "#e8e7d6");
+      const sign = label(text, 2, 1, "#15394d", "#ffffff");
       sign.position.set(x, this.terrain.getHeight(x, z) + 1.2, z);
       sign.rotation.y = Math.atan2(s.tx, s.tz) + Math.PI;
       this.root.add(sign);
@@ -251,8 +251,8 @@ export class Track {
       "F I N D  Y O U R  L I N E",
       19,
       3,
-      "#efe8d8",
-      "#c45e40",
+      "#11110f",
+      "#c5e4f6",
     );
     bill.position.set(38, this.terrain.getHeight(38, -190) + 3, -190);
     this.root.add(bill);

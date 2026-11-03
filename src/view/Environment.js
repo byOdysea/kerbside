@@ -13,8 +13,8 @@ export function label(
   text,
   width = 8,
   height = 2,
-  color = "#f1ede1",
-  bg = "#273d37",
+  color = "#11110f",
+  bg = "#e3f2fb",
 ) {
   const canvas = document.createElement("canvas");
   canvas.width = 1024;
@@ -38,14 +38,14 @@ export function label(
 }
 export class Environment {
   constructor(scene, terrain, layout) {
-    scene.fog = new THREE.Fog("#d9dfd0", 220, 1050);
+    scene.fog = new THREE.Fog("#e3f2fb", 220, 1050);
     const sky = new THREE.Mesh(
       new THREE.SphereGeometry(1600, 32, 20),
       new THREE.ShaderMaterial({
         side: THREE.BackSide,
         uniforms: {
-          top: { value: new THREE.Color("#8ab2bd") },
-          bottom: { value: new THREE.Color("#eee7ce") },
+          top: { value: new THREE.Color("#8ac9eb") },
+          bottom: { value: new THREE.Color("#f1f8fc") },
         },
         vertexShader:
           "varying vec3 p;void main(){p=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",
@@ -56,8 +56,8 @@ export class Environment {
       }),
     );
     scene.add(sky);
-    scene.add(new THREE.HemisphereLight("#ecf2e9", "#51654b", 1.9));
-    this.sun = new THREE.DirectionalLight("#ffdfac", 3.1);
+    scene.add(new THREE.HemisphereLight("#ffffff", "#51654b", 1.9));
+    this.sun = new THREE.DirectionalLight("#fff8e8", 3.1);
     this.sun.position.set(-170, 210, -100);
     this.sun.castShadow = true;
     this.sun.shadow.mapSize.set(2048, 2048);

@@ -5,7 +5,7 @@ import { carUrl } from "./Assets.js";
 const carAsset = new GLTFLoader();
 let carTemplate;
 export class CarView {
-  constructor(scene, { color = "#dd542f", id = "you" } = {}) {
+  constructor(scene, { color = "#6ba6ff", id = "you" } = {}) {
     this.root = new THREE.Group();
     scene.add(this.root);
     this.wheelRig = null;

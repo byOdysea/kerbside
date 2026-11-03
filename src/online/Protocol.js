@@ -13,7 +13,7 @@ export const ONLINE = Object.freeze({
   cleanupMs: 5000,
 });
 export const CAR_IDS = ["you", "sol", "rio", "nova"];
-export const CAR_COLORS = ["#dd542f", "#4d91cc", "#eee5cb", "#77a461"];
+export const CAR_COLORS = ["#6ba6ff", "#076b8c", "#ffffff", "#d9b85e"];
 export const IDLE_INPUT = Object.freeze({
   steerAxis: 0,
   throttleAxis: 0,
